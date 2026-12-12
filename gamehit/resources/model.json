@@ -1,0 +1,123 @@
+{
+  "version": "V63",
+  "training_rows": 6400,
+  "hits": 1280,
+  "budget_known": 394,
+  "platform": "Steam",
+  "groups": {
+    "0": {
+      "count": 2452,
+      "hit_rate": 0.3034257748776509,
+      "fields": {
+        "team": {
+          "known": 2330,
+          "min": 29.0,
+          "max": 418.0,
+          "median": 215.0
+        },
+        "price": {
+          "known": 2383,
+          "min": 9.49,
+          "max": 62.99,
+          "median": 38.63
+        },
+        "languages": {
+          "known": 2379,
+          "min": 4.0,
+          "max": 27.0,
+          "median": 13.0
+        },
+        "size": {
+          "known": 2351,
+          "min": 1.8,
+          "max": 209.7,
+          "median": 18.2
+        },
+        "wish": {
+          "known": 2269,
+          "min": 0.4,
+          "max": 1088.4,
+          "median": 21.2
+        },
+        "views": {
+          "known": 2285,
+          "min": 1.2,
+          "max": 3923.1,
+          "median": 71.6
+        },
+        "budget": {
+          "known": 158,
+          "min": 649.6,
+          "max": 28523.3,
+          "median": 7241.1
+        },
+        "year": {
+          "known": 2450,
+          "min": 2012.0,
+          "max": 2025.0,
+          "median": 2020.0
+        }
+      }
+    },
+    "1": {
+      "count": 3948,
+      "hit_rate": 0.13576494427558258,
+      "fields": {
+        "team": {
+          "known": 3734,
+          "min": 1.0,
+          "max": 15.0,
+          "median": 7.0
+        },
+        "price": {
+          "known": 3851,
+          "min": 0.0,
+          "max": 20.99,
+          "median": 9.76
+        },
+        "languages": {
+          "known": 3819,
+          "min": 1.0,
+          "max": 13.0,
+          "median": 5.0
+        },
+        "size": {
+          "known": 3787,
+          "min": 0.1,
+          "max": 13.6,
+          "median": 1.5
+        },
+        "wish": {
+          "known": 3679,
+          "min": 0.1,
+          "max": 547.2,
+          "median": 8.8
+        },
+        "views": {
+          "known": 3716,
+          "min": 0.3,
+          "max": 3541.9,
+          "median": 26.2
+        },
+        "budget": {
+          "known": 236,
+          "min": 16.0,
+          "max": 1046.2,
+          "median": 262.2
+        },
+        "year": {
+          "known": 3943,
+          "min": 2012.0,
+          "max": 2025.0,
+          "median": 2020.0
+        }
+      }
+    }
+  },
+  "weights": {
+    "ensemble.joblib": "0a3636c9a6176457b433b964f85f9ba0a174ac8ab4a4e02660b66bfd4c5e99b1",
+    "neural_correction.joblib": "03af68c07af836aad6c2f7fbd0de7e5f6006dc4d263af4f4a41d88fcf8036c25",
+    "reconstruction.joblib": "03fc5f4f093bd52c69e959f53aa2a27c0ee0634dc4c797829b5d85754ca8928f",
+    "studio_correction.joblib": "ff40f09f3865436376ee5a676d4038c2e42018416cdc53ae8e41c99bbbf75dcf"
+  }
+}

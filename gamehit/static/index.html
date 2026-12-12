@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101117">
+<title>GameHit AI — аналитика игровых проектов</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/styles.css">
+<script defer src="/static/ui.js"></script>
+<script defer src="/static/charts.js"></script>
+<script defer src="/static/pages.js"></script>
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+<a class="brand" href="/" data-route><span class="brand-symbol"><svg viewBox="0 0 32 32" fill="none"><path d="M5 22 12 9l5 8 5-11 5 5-9 16-6-9-3 7Z" fill="currentColor"/></svg></span><span>GameHit<span class="brand-ai"> AI</span><small>Publisher intelligence</small></span></a>
+<div class="nav-caption">РАБОЧЕЕ ПРОСТРАНСТВО</div>
+<nav id="navigation" aria-label="Основное меню"></nav>
+</aside>
+<div class="main-shell">
+<header class="topbar"><div class="top-left"><button class="icon-button mobile-menu" id="mobile-menu" aria-label="Меню"></button><span class="breadcrumb" id="breadcrumb">Обзор</span></div><div class="top-actions"><div class="popover-wrap"><button class="icon-button" id="notifications" aria-label="Уведомления"></button><div class="popover notification-panel" id="notification-panel" hidden></div></div></div></header>
+<main id="content" class="content" tabindex="-1"></main>
+<footer class="footer"><span>GameHit AI</span><span>Исследовательская аналитика · не гарантия коммерческого результата</span></footer>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
